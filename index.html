@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лаунчер DriftStorm AI Racing</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(160deg, #0a0a1a 0%, #1a0533 60%, #330a1e 100%);
+      color: #ffffff;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+    h1 {
+      font-size: 36px;
+      margin: 0 0 5px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-align: center;
+      background: linear-gradient(90deg, #00e5ff, #ff2d95);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle {
+      color: #8888aa;
+      margin-bottom: 25px;
+      font-size: 14px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      text-align: center;
+    }
+    .hero-image {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 40px rgba(255, 45, 149, 0.35);
+    }
+    .video-container {
+      width: 100%;
+      max-width: 700px;
+      margin-bottom: 25px;
+    }
+    video {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 0 30px rgba(0, 229, 255, 0.25);
+    }
+    .download-btn {
+      padding: 18px 45px;
+      font-size: 19px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #00e5ff, #ff2d95);
+      color: #0a0a1a;
+      text-decoration: none;
+      border-radius: 50px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .download-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(255, 45, 149, 0.6);
+    }
+    .note {
+      margin-top: 25px;
+      font-size: 13px;
+      color: #aaaaaa;
+      line-height: 1.5;
+      text-align: center;
+      max-width: 500px;
+    }
+    .version {
+      margin-top: 15px;
+      font-size: 12px;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <h1>DriftStorm AI Racing</h1>
+  <div class="subtitle">Уличный дрифт • ИИ соперников • Мобильный экшен</div>
+
+  <img src="game-cover.jpg" alt="DriftStorm AI Racing" class="hait-image">
+
+  <div class="video-container">
+    <video controls>
+      <source src="driftstorm-trailer.mp4" type="video/mp4">
+      Браузер не поддерживает видео.
+    </video>
+  </div>
+
+  <a href="DriftStormAIRacing.apk" download="DriftStorm AI Racing.apk" class="download-btn">
+    Скачать для Android
+  </a>
+
+  <p class="note">
+    После скачивания откройте файл в менеджере загрузок и подтвердите установку.
+    Разрешите установку из неизвестных источников, если система попросит.
+  </p>
+
+  <p class="version">Версия 1.0.0 • © 2026 DriftStorm Team</p>
+</body>
+</html>
